@@ -1,11 +1,12 @@
-# 🚀 极速媒体数据提取引擎 (Bilibili OCR & Whisper)
+# 🚀 Universal Subtitle Extractor (视觉 OCR / 语音 Whisper / API 嗅探)
 
-这是一个功能强大的多媒体数据提取工具，专为 Bilibili 视频及本地媒体设计。它整合了 OCR 视觉识别、Whisper 语音转放以及平台 API 抓取三大核心模块，旨在为用户提供最全面、最高效的字幕与文本提取解决方案。
+这是一个功能强大的多媒体数据提取工具，专为 Bilibili 视频、YouTube 视频及本地媒体设计。它整合了 OCR 视觉识别、Whisper 语音转放以及平台 API 抓取三大核心模块，旨在为用户提供全面、高效的字幕提取解决方案。
 
 ## ✨ 核心特性
 
+- **🌍 全球化 UI (i18n)**: 支持 **简体中文 / English** 实时切换，适配不同语言习惯。
 - **👁️ 视觉 OCR 模块**: 基于 RapidOCR (ONNXRuntime) 和 DirectML，支持多核并发处理，能够从视频画面中物理提取硬字幕。支持手动框选 ROI 区域以提高精准度。
-- **🎧 Whisper 语音转录**: 内置 Const-me/Whisper DirectCompute 引擎，利用 GPU 硬加速（无需 CUDA），实现极速音频转文字。支持多种 GGML 模型。
+- **🎧 Whisper 语音转录**: 内置 Const-me/Whisper DirectCompute 引擎，利用 GPU 硬加速（无需 CUDA），实现极速音频转文字。
 - **🌐 平台 API 抓取**: 智能探测 Bilibili 和 YouTube 的弹幕/外挂字幕接口，支持自动下载投稿人上传的字幕或 AI 自动生成的字幕。
 - **⚡ GPU 硬加速**: 深度优化 Windows DirectML 支持，无论是 OCR 还是语音转录，都能充分释放你的显卡性能。
 - **📦 一键式 GUI**: 简洁直观的 Tkinter 界面，支持配置持久化，操作门槛极低。
