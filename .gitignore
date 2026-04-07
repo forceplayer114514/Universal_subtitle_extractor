@@ -1,0 +1,27 @@
+# Bytecode
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller
+build/
+dist/
+_internal/
+*.spec
+
+# Configuration
+bilibili_extractor_config.json
+
+# Local output
+媒体提取库/
+target_audio.wav
+target_audio_raw.wav
+target_video.mp4
+
+# Models (too large for Git)
+whisper/models/
+
+# OS
+.DS_Store
+Thumbs.db
